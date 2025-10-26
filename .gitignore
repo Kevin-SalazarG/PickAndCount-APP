@@ -1,0 +1,141 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ============================================
+# DEPENDENCIES & NODE
+# ============================================
+node_modules/
+package-lock.json
+yarn.lock
+npm-shrinkwrap.json
+
+# ============================================
+# EXPO & BUILD
+# ============================================
+.expo/
+.expo-shared/
+dist/
+web-build/
+build/
+expo-env.d.ts
+*.eas-build-info.json
+
+# ============================================
+# NATIVE & MOBILE BUILDS
+# ============================================
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+build/
+.gradle/
+local.properties
+.classpath
+.project
+.cproject
+*.so
+*.dylib
+*.dll
+*.exe
+
+# ============================================
+# METRO & BUNDLER
+# ============================================
+.metro-health-check*
+.react-native/
+
+# ============================================
+# DEBUG & LOGS
+# ============================================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+lerna-debug.*
+*.log
+logs/
+*.log.*
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+# OS & EDITOR
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# ============================================
+# ENVIRONMENT & SECRETS
+# ============================================
+.env
+.env*.local
+.env.*.local
+!.env.example
+.env.production.local
+
+# ============================================
+# TYPESCRIPT
+# ============================================
+*.tsbuildinfo
+dist/
+out/
+
+# ============================================
+# GENERATED NATIVE FOLDERS
+# ============================================
+/ios
+/android
+
+# ============================================
+# IDE & RUNTIME
+# ============================================
+.cache/
+.next/
+out/
+coverage/
+.nyc_output/
+
+# ============================================
+# TEST & COVERAGE
+# ============================================
+*.lcov
+.coverage
+coverage/
+*.coveragerc
+
+# ============================================
+# TEMPORARY FILES
+# ============================================
+*.tmp
+*.bak
+*.swp
+*.swo
+tmp/
+temp/
+
+# ============================================
+# SYSTEM FILES
+# ============================================
+thumbs.db
+.AppleDouble
